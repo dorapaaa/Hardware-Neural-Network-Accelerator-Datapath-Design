@@ -26,4 +26,4 @@ The accelerator (`nn.v`) executes a multi-stage inference pipeline on two 32-bit
 
 ## Tools & Documentation
 * **HDL & Simulation**: Verilog HDL, Icarus Verilog 12.0, EPWave / GTKWave
-* **Full Technical Report**: Available in Greek (including FSM state diagrams, simulation waveforms, and timing analysis) at `docs/` (`hw_1_report`).
+* **Full Technical Report**: Available in Greek (including FSM state diagrams, simulation waveforms, and timing analysis) at `docs/` (`hw_1_report.pdf`).
